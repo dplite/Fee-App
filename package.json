@@ -1,0 +1,28 @@
+{
+  "name": "school-fee-collection-platform",
+  "version": "1.0.0",
+  "description": "Multi-tenant School Fee Collection Platform with MERN stack",
+  "main": "index.js",
+  "scripts": {
+    "install-frontend": "cd frontend && npm install",
+    "install-backend": "cd backend && npm install",
+    "install-all": "npm run install-frontend && npm run install-backend",
+    "dev-frontend": "cd frontend && npm start",
+    "dev-backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\"",
+    "build-frontend": "cd frontend && npm run build",
+    "start-backend": "cd backend && npm start"
+  },
+  "keywords": [
+    "MERN",
+    "school-management",
+    "fee-collection",
+    "razorpay",
+    "multi-tenant"
+  ],
+  "author": "School Fee Platform",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
